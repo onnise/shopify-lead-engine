@@ -6,6 +6,16 @@ It finds Shopify stores in a niche and country, scans them for conversion (CRO) 
 
 Built by a freelance Shopify developer to replace spreadsheets and copy-pasted cold messages.
 
+## Screenshots
+
+| Dashboard | Leads |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.jpg) | ![Leads](docs/screenshots/leads.jpg) |
+| **CRO audits** | **Outreach queue** |
+| ![CRO audits](docs/screenshots/audits.jpg) | ![Outreach queue](docs/screenshots/outreach.jpg) |
+
+Store names in the screenshots are made up.
+
 ## What it does
 
 - **Discovery**: finds Shopify stores by niche and country using Google results (Serper.dev), or checks a list of URLs you paste.
